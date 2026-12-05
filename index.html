@@ -8,12 +8,16 @@
   <link rel="canonical" href="https://edgeandpower-alt.github.io/jp-smart-calc/">
   <link rel="icon" type="image/png" href="assets/store_avatar.png">
   <link rel="stylesheet" href="styles.css">
+  <script>(function(){const t=localStorage.getItem('sc_theme')||'light';if(t==='light')document.documentElement.setAttribute('data-theme','light');window.toggleTheme=function(){const cur=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';if(cur==='light')document.documentElement.setAttribute('data-theme','light');else document.documentElement.removeAttribute('data-theme');localStorage.setItem('sc_theme',cur);const b=document.getElementById('themeBtn');if(b)b.textContent=cur==='light'?'🌙 Dark':'☀️ Light';};window.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('themeBtn');if(b)b.textContent=(document.documentElement.getAttribute('data-theme')==='light')?'🌙 Dark':'☀️ Light';});})();</script>
 </head>
 <body>
   <div class="container">
     <header class="nav">
       <span class="brand"><img src="assets/store_avatar.png" alt="Logo" style="width:34px;height:34px;border-radius:8px;">スマート試算ラボ</span>
-      <span style="color:var(--muted);font-size:0.88rem;">2 種類の無料シミュレーター公開中</span>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button id="themeBtn" class="theme-btn" type="button" onclick="toggleTheme()">☀️ Light</button>
+        <span style="color:var(--muted);font-size:0.88rem;">2 種類の無料シミュレーター公開中</span>
+      </div>
     </header>
     <h1>AIコスト・SaaS収益・財務シミュレーション総合ハブ</h1>
     <p class="subtitle">スライダーを動かすだけで瞬時にコスト削減額と収益性を試算。Excel/CSVモデル・オフラインダッシュボードも完備。</p>
